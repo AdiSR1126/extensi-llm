@@ -1,0 +1,5 @@
+backend/data/phishing_email.csv
+*.joblib
+__pycache__/
+*.png
+.env
